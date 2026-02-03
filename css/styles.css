@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;}
+
+  body{
+    background: #1f2937;
+  }
+ 
+.menu{
+    
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 5px solid white);
+    
+
+}
+
+.logo{
+    height: 150px;
+    width: auto;
+    
+
+}
+
+.menu ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    
+
+    
+}
+
+
+ .menu ul li {
+    width: 120px;
+    text-align: center;
+   border: 1px solid;
+   padding: 10px;
+   background-color:  #374151;
+   border-radius: 10px;
+   border: 2px solid transparent;
+ }
+
+ .menu ul li:hover{
+    background-color: #111827;
+    color: beige;
+ }
+
+ 
+
+ .informacao{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1000px;
+    min-height: 400px;
+    margin: auto;
+    padding: 60px ;
+
+
+ }
+
+ .imagem01{
+    
+    max-width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    display: block;
+    
+  
+    
+ }
+
+ .agendamento{
+    padding: 20px;
+    max-width:
+    width: 100px;
+    margin: 0 auto;
+    text-align: center;
+    
+ }
+  .agendamento h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #535858;
+    margin: 20px;
+
+  }
+
+  .form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+ .form input,
+.form select,
+.form textarea{
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #f3f4f6;
+    color: rgb(8, 62, 43);
+
+
+}
+
+.form button{
+    padding:12px ;
+    border: 2px solid transparent;
+     background: #f3f4f6;
+     cursor: pointer;
+     border-radius: 6px;
+     text-transform: uppercase;
+    
+
+}
+
+.form button:hover{
+    background: rgb(188, 180, 180);
+    color: white;
+}
+
+
+.rodape {
+
+  
+  color:white;
+  padding: 40px 20px;
+  text-align: center;
+  line-height: 1.8;
+  border-top: 5px solid white;
+  
+}
+
+.rodape a {
+  color: #00b894;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.rodape a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .menu, ul {
+    display: flex;
+    justify-content: center;
+  
+    
+  }
+
+  .logo {
+    display: none;
+  }
+
+  .menu ul {
+    gap: 15px;
+  }
+
+  .menu ul li {
+    width: 90%;
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .informacao{
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+
+  .informacao {
+    padding: 20px 10px;
+  }
+
+  .agendamento h1 {
+    font-size: 24px;
+  }
+
+  .form {
+    gap: 8px;
+  }
+
+  .form input,
+  .form select,
+  .form textarea,
+  .form button {
+    padding: 10px;
+  }
+}
